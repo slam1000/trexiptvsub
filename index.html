@@ -1032,7 +1032,7 @@
           <ul>
             <li><a href="#setup">Device Setup &amp; Guides</a></li>
             <li><a href="#faq">Frequently Asked Questions</a></li>
-            <li><a href="https://wa.me/212600160196?text=Hello%20Trexiptvsub.com%20Support%2C%20I%20need%20help." target="_blank" rel="noopener">WhatsApp Support (+212600160196)</a></li>
+            <li><a href="https://wa.me/212600160196?text=I%20want%20support%20from%20Trexiptvsub.com." target="_blank" rel="noopener">WhatsApp Support (+212600160196)</a></li>
           </ul>
         </div>
       </div>
@@ -1040,7 +1040,7 @@
     </div>
   </footer>
 
-  <a href="https://wa.me/212600160196?text=Hello%20Trexiptvsub.com%20Support%2C%20I%20need%20help." target="_blank" rel="noopener" class="wa-float">
+  <a href="https://wa.me/212600160196?text=I%20want%20support%20from%20Trexiptvsub.com." target="_blank" rel="noopener" class="wa-float">
     WhatsApp Support
   </a>
 
@@ -1059,8 +1059,7 @@
       const price = btn.dataset.price || "";
 
       const msg =
-        `Website: ${SITE_NAME}\n` +
-        `Package: ${plan}\n` +
+        `I want ${plan} from ${SITE_NAME}\n` +
         `Credits / Duration: ${credits}\n` +
         `Price: ${price}`;
 
@@ -1079,8 +1078,7 @@
       const catsLabel = cats.length ? cats.join(", ") : "General";
 
       const msg =
-        `Website: ${SITE_NAME}\n` +
-        `Request Type: Trial Request\n` +
+        `I want a trial from ${SITE_NAME}\n` +
         `Categories: ${catsLabel}\n` +
         `Device: ${device}\n` +
         `Login Format: ${format}`;
@@ -1111,8 +1109,7 @@
     orderSelectedPackBtn.addEventListener("click", () => {
       const [creditsStr, costStr] = packSelect.value.split("|");
       const msg =
-        `Website: ${SITE_NAME}\n` +
-        `Package: ${creditsStr} Credits Reseller Package\n` +
+        `I want ${creditsStr} Credits Reseller Package from ${SITE_NAME}\n` +
         `Credits: ${creditsStr} Credits\n` +
         `Price: ${costStr}€`;
 

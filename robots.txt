@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://trexiptvsub.com/sitemap.xml
+Sitemap: https://www.trexiptvsub.com/sitemap.xml

@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trex iptv official pricing</title>
+  <meta name="description" content="Trex IPTV 2027 official pricing — Subscription plans (17€, 32€, 47€, 70€), reseller credit bundles (60 to 1200 credits), plan comparison, and instant WhatsApp support." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://trexiptvsub.com/pricing.html" />
+
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --surface-2: #162036;
+      --accent: #10b981;
+      --accent-dark: #059669;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #1e293b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 92%; max-width: 1180px; margin: 0 auto; }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 11, 20, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .logo { font-size: 1.3rem; font-weight: 800; letter-spacing: 0.4px; }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.9rem; color: var(--muted); }
+    .nav-links a:hover, .nav-links a.active { color: var(--accent); font-weight: 700; }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s ease;
+      text-align: center;
+    }
+    .btn-primary { background: var(--accent); color: #032219; }
+    .btn-primary:hover { background: var(--accent-dark); color: #fff; }
+    .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .btn-outline:hover { border-color: var(--accent); }
+
+    /* Hero */
+    .hero {
+      padding: 60px 0 42px;
+      text-align: center;
+      background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.16), transparent 62%);
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .hero h1 { font-size: clamp(2rem, 4.2vw, 3rem); font-weight: 800; margin-bottom: 12px; }
+    .hero p { color: var(--muted); max-width: 740px; margin: 0 auto 24px; }
+    .hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    /* Sections */
+    section { padding: 54px 0; }
+    .sec-head { text-align: center; max-width: 740px; margin: 0 auto 32px; }
+    .sec-head h2 { font-size: clamp(1.55rem, 3vw, 2.15rem); font-weight: 800; margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); }
+
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 { font-size: 1.18rem; margin-bottom: 6px; }
+    .meta-tag { color: var(--accent); font-size: 0.84rem; font-weight: 600; margin-bottom: 10px; }
+    .price-big { font-size: 1.95rem; font-weight: 800; margin: 8px 0 14px; }
+    .price-big span { font-size: 0.9rem; color: var(--muted); font-weight: 500; }
+
+    .card ul { list-style: none; color: var(--muted); font-size: 0.91rem; margin-bottom: 20px; }
+    .card ul li { padding: 6px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+    .card ul li::before { content: "✓ "; color: var(--accent); font-weight: 700; }
+
+    .featured { border: 2px solid var(--accent); position: relative; }
+    .badge-top {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent);
+      color: #032219;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-top: 28px;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 0.92rem; }
+    th, td { padding: 13px 16px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: var(--surface-2); color: var(--text); font-weight: 700; }
+    td { color: var(--muted); }
+
+    /* Calculator */
+    .calc-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      align-items: end;
+    }
+    input, select {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.94rem;
+    }
+    .calc-result {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px;
+    }
+    .calc-result strong { display: block; font-size: 1.4rem; color: var(--accent); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 34px 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      margin-bottom: 20px;
+    }
+    .footer-grid h4 { color: var(--text); margin-bottom: 10px; }
+    .footer-grid ul { list-style: none; }
+    .footer-grid li { margin-bottom: 6px; }
+    .footer-grid a:hover { color: var(--accent); }
+
+    .wa-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: #fff;
+      font-weight: 700;
+      padding: 13px 20px;
+      border-radius: 50px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      z-index: 200;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">TREX<span>IPTVSUB</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#individual-plans" class="active">Pricing</a>
+        <a href="#wholesale-credits">Reseller Credits</a>
+        <a href="#profit-calc">Profit Estimator</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <a href="https://wa.me/212600160196?text=I%20want%20pricing%20details%20from%20Trexiptvsub.com" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp Order</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="pill">Trexiptvsub.com · 2027 Transparent Rate Card</span>
+        <h1>trex iptv official pricing</h1>
+        <p>Compare 2027 individual subscription durations (17€ to 70€) and wholesale reseller credit bundles (60 to 1200 credits) with direct WhatsApp ordering.</p>
+        <div class="hero-actions">
+          <a href="#individual-plans" class="btn btn-primary">Individual Plans 2027</a>
+          <a href="#wholesale-credits" class="btn btn-outline">Reseller Credit Bundles</a>
+          <a href="#profit-calc" class="btn btn-outline">Calculate Reseller Profit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wholesale Credits First (Different Order from Homepage) -->
+    <section id="wholesale-credits">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Wholesale Reseller Credit Bundles (2027)</h2>
+          <p>1 Credit = 1 Month of Service. Non-expiring credits with reseller panel access and tiered volume pricing.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div>
+              <h3>60 Credits</h3>
+              <div class="meta-tag">60 months of service · 2.20€ per credit</div>
+              <div class="price-big">132€ <span>/ 60 credits</span></div>
+              <ul>
+                <li>60 months to distribute</li>
+                <li>60 × 1-mo or 5 × 12-mo plans</li>
+                <li>Free reseller panel &amp; 24/7 support</li>
+                <li>Non-expiring credits</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline wa-order-btn" target="_blank" rel="noopener"
+               data-plan="60 Credits Reseller Package" data-credits="60 Credits" data-price="132€" href="#">
+              Buy 60 Credits
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <h3>120 Credits</h3>
+              <div class="meta-tag">120 months of service · ≈ 1.64€ per credit</div>
+              <div class="price-big">197€ <span>/ 120 credits</span></div>
+              <ul>
+                <li>120 months to distribute</li>
+                <li>120 × 1-mo or 10 × 12-mo plans</li>
+                <li>Free reseller panel &amp; 24/7 support</li>
+                <li>Non-expiring credits</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline wa-order-btn" target="_blank" rel="noopener"
+               data-plan="120 Credits Reseller Package" data-credits="120 Credits" data-price="197€" href="#">
+              Buy 120 Credits
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <h3>240 Credits</h3>
+              <div class="meta-tag">240 months of service · ≈ 1.61€ per credit</div>
+              <div class="price-big">387€ <span>/ 240 credits</span></div>
+              <ul>
+                <li>Save 10€ vs 2×120</li>
+                <li>20 × 12-month plans</li>
+                <li>Free reseller panel &amp; priority support</li>
+                <li>Non-expiring credits</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline wa-order-btn" target="_blank" rel="noopener"
+               data-plan="240 Credits Reseller Package" data-credits="240 Credits" data-price="387€" href="#">
+              Buy 240 Credits
+            </a>
+          </div>
+
+          <div class="card featured">
+            <span class="badge-top">POPULAR RESELLER TIER</span>
+            <div>
+              <h3>480 Credits</h3>
+              <div class="meta-tag">480 months of service · ≈ 1.60€ per credit</div>
+              <div class="price-big">767€ <span>/ 480 credits</span></div>
+              <ul>
+                <li>Save 30€ vs 4×120</li>
+                <li>40 × 12-month plans</li>
+                <li>Free reseller panel &amp; white-label option</li>
+                <li>Non-expiring credits</li>
+              </ul>
+            </div>
+            <a class="btn btn-primary wa-order-btn" target="_blank" rel="noopener"
+               data-plan="480 Credits Reseller Package" data-credits="480 Credits" data-price="767€" href="#">
+              Buy 480 Credits
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <h3>600 Credits</h3>
+              <div class="meta-tag">600 months of service · ≈ 1.58€ per credit</div>
+              <div class="price-big">947€ <span>/ 600 credits</span></div>
+              <ul>
+                <li>Save 50€ vs 5×120</li>
+                <li>50 × 12-month plans</li>
+                <li>Free panel + custom branding</li>
+                <li>Non-expiring credits</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline wa-order-btn" target="_blank" rel="noopener"
+               data-plan="600 Credits Reseller Package" data-credits="600 Credits" data-price="947€" href="#">
+              Buy 600 Credits
+            </a>
+          </div>
+
+          <div class="card featured">
+            <span class="badge-top">BEST WHOLESALE VALUE</span>
+            <div>
+              <h3>1200 Credits</h3>
+              <div class="meta-tag">1200 months of service · ≈ 1.50€ per credit</div>
+              <div class="price-big">1797€ <span>/ 1200 credits</span></div>
+              <ul>
+                <li>Save 200€ vs 10×120</li>
+                <li>100 × 12-month plans</li>
+                <li>Free panel + full white-label &amp; API</li>
+                <li>Non-expiring credits</li>
+              </ul>
+            </div>
+            <a class="btn btn-primary wa-order-btn" target="_blank" rel="noopener"
+               data-plan="1200 Credits Reseller Package" data-credits="1200 Credits" data-price="1797€" href="#">
+              Buy 1200 Credits
+            </a>
+          </div>
+        </div>
+
+        <!-- Profit Estimator -->
+        <div id="profit-calc" class="calc-box">
+          <div>
+            <label for="packSelect" style="display:block;font-size:0.85rem;color:var(--muted);margin-bottom:6px;">Select Credit Bundle</label>
+            <select id="packSelect">
+              <option value="60|132">60 Credits (132€)</option>
+              <option value="120|197">120 Credits (197€)</option>
+              <option value="240|387">240 Credits (387€)</option>
+              <option value="480|767" selected>480 Credits (767€)</option>
+              <option value="600|947">600 Credits (947€)</option>
+              <option value="1200|1797">1200 Credits (1797€)</option>
+            </select>
+          </div>
+          <div>
+            <label for="sellPriceInput" style="display:block;font-size:0.85rem;color:var(--muted);margin-bottom:6px;">Avg. Resale Price per Credit (€)</label>
+            <input type="number" id="sellPriceInput" value="15" min="2" max="100" step="0.5" />
+          </div>
+          <div class="calc-result">
+            <span style="font-size:0.82rem;color:var(--muted);">Estimated Revenue</span>
+            <strong id="estRev">7,200€</strong>
+          </div>
+          <div class="calc-result">
+            <span style="font-size:0.82rem;color:var(--muted);">Estimated Profit</span>
+            <strong id="estProfit">6,433€</strong>
+          </div>
+          <div style="grid-column: 1 / -1; text-align: right;">
+            <button type="button" class="btn btn-primary" id="orderSelectedPackBtn">Order Selected Credit Pack via WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Individual Subscriptions 2027 -->
+    <section id="individual-plans">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Individual Subscriptions 2027</h2>
+          <p>Flexible durations from 1 month to 12 months with instant WhatsApp order routing.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="card">
+            <div>
+              <h3>1 Month</h3>
+              <div class="meta-tag">Monthly billing · Short-term access</div>
+              <div class="price-big">17€ <span>/ 1 month</span></div>
+              <ul>
+                <li>25,000+ Live Channels</li>
+                <li>HD, Full HD &amp; 4K streams</li>
+                <li>60,000+ Movies &amp; Series</li>
+                <li>Anti-freeze streaming</li>
+                <li>24/7 WhatsApp support</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline wa-order-btn" target="_blank" rel="noopener"
+               data-plan="1 Month (2027 Plan)" data-credits="1 Month Access" data-price="17€" href="#">
+              Buy Now
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <h3>3 Months</h3>
+              <div class="meta-tag">Quarterly billing · Save 42% vs monthly</div>
+              <div class="price-big">32€ <span>/ 3 months</span></div>
+              <ul>
+                <li>All 1 Month features</li>
+                <li>Sports &amp; live event coverage</li>
+                <li>Electronic Program Guide (EPG)</li>
+                <li>Multi-device player compatibility</li>
+                <li>24/7 technical assistance</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline wa-order-btn" target="_blank" rel="noopener"
+               data-plan="3 Months (2027 Plan)" data-credits="3 Months Access" data-price="32€" href="#">
+              Buy Now
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <h3>6 Months</h3>
+              <div class="meta-tag">Semi-annual billing · Save 58% vs monthly</div>
+              <div class="price-big">47€ <span>/ 6 months</span></div>
+              <ul>
+                <li>All 3 Months features</li>
+                <li>4K Ultra HD channels included</li>
+                <li>Regional &amp; international lineups</li>
+                <li>Priority WhatsApp support</li>
+                <li>Regular VOD updates</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline wa-order-btn" target="_blank" rel="noopener"
+               data-plan="6 Months (2027 Plan)" data-credits="6 Months Access" data-price="47€" href="#">
+              Buy Now
+            </a>
+          </div>
+
+          <div class="card featured">
+            <span class="badge-top">BEST VALUE 2027 · 5.83€/MO</span>
+            <div>
+              <h3>12 Months</h3>
+              <div class="meta-tag">Annual billing · Save 71% vs monthly</div>
+              <div class="price-big">70€ <span>/ 12 months</span></div>
+              <ul>
+                <li>All 6 Months features</li>
+                <li>25,000+ Live Channels HD/FHD/4K</li>
+                <li>60,000+ Movies &amp; Series library</li>
+                <li>Full sports &amp; event packages</li>
+                <li>Lowest monthly cost (5.83€/mo)</li>
+              </ul>
+            </div>
+            <a class="btn btn-primary wa-order-btn" target="_blank" rel="noopener"
+               data-plan="12 Months (2027 Plan)" data-credits="12 Months Access" data-price="70€" href="#">
+              Buy Now
+            </a>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Comparison Metric</th>
+                <th>1 Month</th>
+                <th>3 Months</th>
+                <th>6 Months</th>
+                <th>12 Months</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Total Price</strong></td>
+                <td>17€</td>
+                <td>32€</td>
+                <td>47€</td>
+                <td><strong>70€</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Monthly Equivalent</strong></td>
+                <td>17.00€ / mo</td>
+                <td>10.67€ / mo</td>
+                <td>7.83€ / mo</td>
+                <td><strong>5.83€ / mo</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Savings vs Monthly</strong></td>
+                <td>—</td>
+                <td>Save 42%</td>
+                <td>Save 58%</td>
+                <td><strong>Save 71%</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Content &amp; Support</strong></td>
+                <td>25k+ Live / 60k+ VOD</td>
+                <td>25k+ Live / 60k+ VOD + EPG</td>
+                <td>25k+ Live / 60k+ VOD + 4K</td>
+                <td>Full access + priority care</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Trexiptvsub.com</h4>
+          <p>2027 subscription plans, reseller credit packages, device setup guides, and 24/7 support.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#wholesale-credits">Reseller Credit Bundles</a></li>
+            <li><a href="#individual-plans">Individual Plans 2027</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>WhatsApp Support</h4>
+          <ul>
+            <li><a href="https://wa.me/212600160196?text=I%20want%20support%20from%20Trexiptvsub.com" target="_blank" rel="noopener">+212 600 160 196</a></li>
+            <li>Available 24/7 for plans &amp; resellers</li>
+          </ul>
+        </div>
+      </div>
+      <p style="text-align:center;">&copy; 2026–2027 Trexiptvsub.com — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/212600160196?text=I%20want%20support%20from%20Trexiptvsub.com" target="_blank" rel="noopener" class="wa-float">
+    WhatsApp Support
+  </a>
+
+  <script>
+    const WA_PHONE = "212600160196";
+    const SITE_NAME = "Trexiptvsub.com";
+
+    function buildWhatsAppUrl(message) {
+      return `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(message)}`;
+    }
+
+    document.querySelectorAll(".wa-order-btn").forEach((btn) => {
+      const plan = btn.dataset.plan || "Selected Package";
+      const credits = btn.dataset.credits || "Standard";
+      const price = btn.dataset.price || "";
+
+      const msg =
+        `I want ${plan} from ${SITE_NAME}\n` +
+        `Credits / Duration: ${credits}\n` +
+        `Price: ${price}`;
+
+      btn.href = buildWhatsAppUrl(msg);
+    });
+
+    const packSelect = document.getElementById("packSelect");
+    const sellPriceInput = document.getElementById("sellPriceInput");
+    const estRev = document.getElementById("estRev");
+    const estProfit = document.getElementById("estProfit");
+    const orderSelectedPackBtn = document.getElementById("orderSelectedPackBtn");
+
+    function updateCalc() {
+      const [creditsStr, costStr] = packSelect.value.split("|");
+      const credits = Number(creditsStr);
+      const cost = Number(costStr);
+      const sellPrice = Math.max(0, Number(sellPriceInput.value) || 0);
+
+      const revenue = credits * sellPrice;
+      const profit = revenue - cost;
+
+      estRev.textContent = `${revenue.toLocaleString("en-US", { maximumFractionDigits: 2 })}€`;
+      estProfit.textContent = `${profit.toLocaleString("en-US", { maximumFractionDigits: 2 })}€`;
+    }
+
+    orderSelectedPackBtn.addEventListener("click", () => {
+      const [creditsStr, costStr] = packSelect.value.split("|");
+      const msg =
+        `I want ${creditsStr} Credits Reseller Package from ${SITE_NAME}\n` +
+        `Credits: ${creditsStr} Credits\n` +
+        `Price: ${costStr}€`;
+
+      window.open(buildWhatsAppUrl(msg), "_blank", "noopener");
+    });
+
+    packSelect.addEventListener("change", updateCalc);
+    sellPriceInput.addEventListener("input", updateCalc);
+    updateCalc();
+  </script>
+</body>
+</html>
